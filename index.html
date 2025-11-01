@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Amazon Clone — Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Topbar -->
+  <header class="topbar">
+    <div class="logo">
+      <img src="amazinlogo.jpeg`" alt="logo">
+      <div style="font-size:12px;opacity:.9">Deliver to Pakistan</div>
+    </div>
+
+    <div class="search">
+      <input id="searchInput" placeholder="Search Amazon clone" aria-label="Search" />
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <div class="account">
+      <small>Hello, Sign in</small>
+      <div>Account & Lists ▾</div>
+    </div>
+
+    <div class="cart">
+      <div style="display:flex;align-items:center;gap:8px">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M7 4h-2l-1 2v2h2l3.6 7.59-1.35 2.45A1 1 0 0 0 9.2 19h8.45a1 1 0 0 0 .92-.62l2.68-6.43A1 1 0 0 0 20.2 10H8.53" stroke="#fff" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <div>Cart (<span id="cartCount">0</span>)</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav-inner container">
+      <div>All</div>
+      <div>Today's Deals</div>
+      <div>Customer Service</div>
+      <div>Registry</div>
+      <div>Gift Cards</div>
+      <div>Sell</div>
+    </div>
+  </nav>
+
+  <!-- Main content -->
+  <main class="container">
+    <section class="hero">
+      <img src="https://via.placeholder.com/600x300?text=Deal+Banner" alt="banner">
+      <div class="cta">
+        <h2>Welcome to the Amazon Clone demo</h2>
+        <p>This is a static demo with categories, search, and a mini cart counter.</p>
+        <button onclick="document.getElementById('searchInput').focus()">Start shopping</button>
+      </div>
+    </section>
+
+    <div class="layout">
+      <aside class="sidebar">
+        <h3>Shop by Category</h3>
+        <div class="category"><a href="#" onclick="filterCategory('All')">All</a></div>
+        <div class="category"><a href="#" onclick="filterCategory('Electronics')">Electronics</a></div>
+        <div class="category"><a href="#" onclick="filterCategory('Home')">Home & Kitchen</a></div>
+        <div class="category"><a href="#" onclick="filterCategory('Books')">Books</a></div>
+        <div class="category"><a href="#" onclick="filterCategory('Fashion')">Fashion</a></div>
+        <div class="category"><a href="#" onclick="filterCategory('Toys')">Toys</a></div>
+      </aside>
+
+      <section>
+        <div class="top-row">
+          <h3>Featured products</h3>
+          <span>Showing <span id="shownCount">0</span> results</span>
+        </div>
+
+        <div id="products" class="grid"></div>
+      </section>
+    </div>
+
+    <footer>
+      <div>© Demo — Amazon Clone. Not affiliated with Amazon.</div>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
